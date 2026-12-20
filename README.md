@@ -12,11 +12,11 @@
 
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="28 commits, 9 pull requests, 1 issue, 11 stars, 18 public repositories"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages by bytes in non-fork repositories: Python 52%, HTML 21%, JavaScript 12%, CSS 9%, TypeScript 5%, Other 1%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages by bytes in non-fork repositories: Python 51%, HTML 20%, JavaScript 14%, CSS 9%, TypeScript 5%, Other 1%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="2025-12-21 to 2026-12-21: 104 contributions. Current streak: 0 days. Longest: 5 days."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="2025-12-21 to 2026-12-20: 104 contributions. Current streak: 1 day. Longest: 5 days."></picture>
 </p>
 
 <p align="center">
