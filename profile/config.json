@@ -1,0 +1,92 @@
+{
+  "username": "Khanhslee",
+  "name": "Khle",
+  "role": "Just a human studying Information Security.",
+  "location": "Lao Cai, Vietnam",
+  "photo": {
+    "file": "avatar.jpg",
+    "left": 211,
+    "top": 354,
+    "size": 320,
+    "background": 200
+  },
+  "about": [
+    {
+      "message": "studying penetration testing",
+      "date": "today"
+    },
+    {
+      "message": "practicing pentesting & building the Last Kingdom Minecraft Java mod",
+      "date": "this week"
+    },
+    {
+      "message": "tinkering with random tech experiments",
+      "date": "last month"
+    },
+    {
+      "message": "started uni in 2024, obsessed with computers like a mad scientist since 2018",
+      "date": "2018"
+    }
+  ],
+  "stack": [
+    "Python",
+    "Java",
+    "Linux",
+    "Kali Linux",
+    "Git",
+    "Docker",
+    "VS Code",
+    "Wireshark"
+  ],
+  "projects": [],
+  "links": [
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/khanhslee.n/"
+    },
+    {
+      "name": "TikTok",
+      "url": "https://www.tiktok.com/@khanhslee07"
+    },
+    {
+      "name": "CurseForge",
+      "url": "https://www.curseforge.com/members/khanhslee"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@khanhln1516"
+    }
+  ],
+  "footer": {
+    "command": "git push origin main",
+    "result": "Everything up-to-date"
+  },
+  "themes": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": [
+        "#F1E2DD",
+        "#F7C6BF",
+        "#F08A80",
+        "#E1141A",
+        "#9A0B10"
+      ]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": [
+        "#24100F",
+        "#5A0D12",
+        "#9A1218",
+        "#E1141A",
+        "#FF5A5E"
+      ]
+    }
+  }
+}
